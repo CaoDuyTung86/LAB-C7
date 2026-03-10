@@ -1,0 +1,390 @@
+fileFormatVersion: 2
+guid: b02a7537312619b4ea2b533fae35b323
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5003648250884544309
+    second: Valorant_logo_-_pink_color_version_0
+  - first:
+      213: -27782011828451977
+    second: Valorant_logo_-_pink_color_version_1
+  - first:
+      213: 1752745287555578037
+    second: Valorant_logo_-_pink_color_version_2
+  - first:
+      213: 6048677006105037429
+    second: Valorant_logo_-_pink_color_version_3
+  - first:
+      213: -3231628434013230864
+    second: Valorant_logo_-_pink_color_version_4
+  - first:
+      213: -2964621616266926614
+    second: Valorant_logo_-_pink_color_version_5
+  - first:
+      213: 6897515317391876400
+    second: Valorant_logo_-_pink_color_version_6
+  - first:
+      213: -7894524101288094603
+    second: Valorant_logo_-_pink_color_version_7
+  - first:
+      213: 5182828851790169183
+    second: Valorant_logo_-_pink_color_version_8
+  - first:
+      213: 2577763019625051897
+    second: Valorant_logo_-_pink_color_version_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 143
+        width: 181
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8a5012d687f8ab0800000000000000
+      internalID: -5003648250884544309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 218
+        width: 121
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775c1dd486c4d9ff0800000000000000
+      internalID: -27782011828451977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b87d767d80035810800000000000000
+      internalID: 1752745287555578037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 7
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ac6f590b731f350800000000000000
+      internalID: 6048677006105037429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_4
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 7
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8e698af03f623d0800000000000000
+      internalID: -3231628434013230864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_5
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 6
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae527f4e85c8bd6d0800000000000000
+      internalID: -2964621616266926614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_6
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 7
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03165f5f2a5e8bf50800000000000000
+      internalID: 6897515317391876400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 7
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57496f72824017290800000000000000
+      internalID: -7894524101288094603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_8
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 7
+        width: 72
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f544992816b1de740800000000000000
+      internalID: 5182828851790169183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Valorant_logo_-_pink_color_version_9
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 7
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6b3eb0fcd06c320800000000000000
+      internalID: 2577763019625051897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Valorant_logo_-_pink_color_version_0: -5003648250884544309
+      Valorant_logo_-_pink_color_version_1: -27782011828451977
+      Valorant_logo_-_pink_color_version_2: 1752745287555578037
+      Valorant_logo_-_pink_color_version_3: 6048677006105037429
+      Valorant_logo_-_pink_color_version_4: -3231628434013230864
+      Valorant_logo_-_pink_color_version_5: -2964621616266926614
+      Valorant_logo_-_pink_color_version_6: 6897515317391876400
+      Valorant_logo_-_pink_color_version_7: -7894524101288094603
+      Valorant_logo_-_pink_color_version_8: 5182828851790169183
+      Valorant_logo_-_pink_color_version_9: 2577763019625051897
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
